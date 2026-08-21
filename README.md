@@ -140,7 +140,7 @@ SGP_Mitra-main/
 
 ####  **1. Clone the Repository**
 ```bash
-git clone -b Smit https://github.com/your-username/SGP_Mitra.git
+git clone -b Smit https://github.com/Dhruvil-Joshi/SGP_Mitra.git
 cd SGP_Mitra-main
 ```
 
@@ -347,9 +347,9 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 ##  Support
 
 - **Email**: support@sgpmitra.com
-- **Issues**: [GitHub Issues](https://github.com/your-username/SGP_Mitra/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/your-username/SGP_Mitra/discussions)
-- **Documentation**: [Wiki](https://github.com/your-username/SGP_Mitra/wiki)
+- **Issues**: [GitHub Issues](https://github.com/Dhruvil-Joshi/SGP_Mitra/issues)
+- **Discussions**: [GitHub Discussions](https://github.com/Dhruvil-Joshi/SGP_Mitra/discussions)
+- **Documentation**: [Wiki](https://github.com/Dhruvil-Joshi/SGP_Mitra/wiki)
 
 ##  Changelog
 
@@ -376,7 +376,7 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 *Built with  by Team SGP | Making Mental Health Support Accessible to Everyone*
 
 </div>
-1. git clone -b Smit https://github.com/your-username/SGP_Mitra.git
+1. git clone -b https://github.com/Dhruvil-Joshi/SGP_Mitra.git
 2. cd SGP_Mitra-main
 3. python -m venv venv
 4. venv\Scripts\activate
