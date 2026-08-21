@@ -1,0 +1,83 @@
+
+.faq-wrapper {
+  display: flex;
+  justify-content: center;
+  background-color: #faf8ff;
+  align-items: center;
+  padding:100px 20px 20px /* Ensures vertical centering */;
+  margin: 50px;
+
+}
+
+.faq-container {
+  max-width: 600px;
+  margin: 10px auto;
+  padding: 20px;
+  background-color: #c291ed;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Title styling */
+.faq-title {
+  text-align: center;
+  color: black;
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+/* FAQ item */
+.faq-item {
+  background: white;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  overflow: hidden;
+  transition: all 0.3s ease-in-out;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* FAQ question button */
+.faq-question {
+  width: 100%;
+  background: white;
+  border: none;
+  padding: 15px;
+  text-align: left;
+  font-size: 16px;
+  font-weight: bold;
+  color: #1e293b;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 8px;
+  transition: background 0.3s ease;
+}
+
+.faq-question:hover {
+  background: #dbbcf5;
+}
+
+/* Arrow for expansion */
+.faq-arrow {
+  font-size: 18px;
+  color: #b671f2;
+}
+
+/* Answer section */
+.faq-answer {
+  max-height: 0;
+  padding: 0 15px;
+  font-size: 14px;
+  color: #374151;
+  background: white;
+  transition: max-height 0.3s ease-in-out, padding 0.3s ease-in-out;
+  overflow: hidden;
+}
+
+/* When the FAQ is open, show answer */
+.faq-item.open .faq-answer {
+  max-height: 100px;
+  padding: 15px;
+}
