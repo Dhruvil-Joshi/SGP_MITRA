@@ -5,8 +5,6 @@
 [![React](https://img.shields.io/badge/React-18.0+-61DAFB.svg)](https://reactjs.org/)
 [![Flask](https://img.shields.io/badge/Flask-2.0+-green.svg)](https://flask.palletsprojects.com/)
 
-###  **Demo Video**: [View Project Demo](https://drive.google.com/drive/folders/1UT4d0eRqJ1zEbYlfFOOReaX_usj8MpnZ?usp=sharing)
-
 ##  About The Project
 
 **SGP Mitra** is an advanced AI-powered mental wellness assistant designed to provide personalized emotional support and mental health guidance. Built with modern web technologies, it combines the power of Large Language Models (LLMs), sentiment analysis, and machine learning to deliver a comprehensive mental health platform.
